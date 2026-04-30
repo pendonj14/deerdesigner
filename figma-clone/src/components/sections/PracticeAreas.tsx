@@ -68,21 +68,21 @@ export default function PracticeAreas() {
             return (
               <div 
                 key={idx} 
-                className="bg-[#1f2229]/60 border border-white/5 rounded-lg p-10 hover:bg-[#1f2229] hover:border-[#c5aa82]/20 transition-all duration-500 group flex flex-col h-full cursor-pointer"
+                className="bg-[#1f2229]/60 border border-white/5 rounded-lg p-10 hover:bg-[#1f2229] hover:border-[#c5aa82]/20 transition-all duration-500 group flex flex-col h-full cursor-pointer font-['Cormorant_Garamond',_serif]"
               >
                 <div className="text-[#c5aa82] mb-8">
                   <Icon strokeWidth={1} className="w-11 h-11" />
                 </div>
                 
-                <h4 className="text-white text-sm tracking-[0.15em] uppercase mb-6 font-medium">
+                <h4 className="text-white text-[17px] tracking-[0.15em] uppercase mb-6 font-medium">
                   {area.title}
                 </h4>
                 
-                <p className="text-white/60 text-[15.5px] leading-relaxed font-serif mb-10 flex-grow">
+                <p className="text-white/60 text-[18px] leading-relaxed mb-10 flex-grow">
                   {area.desc}
                 </p>
                 
-                <div className="text-[#c5aa82] text-[10px] tracking-[0.2em] uppercase flex items-center gap-3 group-hover:gap-5 transition-all duration-300 mt-auto">
+                <div className="text-[#c5aa82] text-[13px] tracking-[0.2em] uppercase flex items-center gap-3 group-hover:gap-5 transition-all duration-300 mt-auto font-bold">
                   <span>Learn More</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="transform">
                     <path d="M5 12h14M12 5l7 7-7 7"/>

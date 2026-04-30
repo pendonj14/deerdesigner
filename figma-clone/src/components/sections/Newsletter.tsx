@@ -17,27 +17,27 @@ export default function Newsletter() {
       `}} />
 
       {/* Main Newsletter Section */}
-      <section className="bg-[#FCF9F2] py-20 px-6 md:px-12 lg:px-24 w-full flex items-center justify-center">
-        <div className="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+      <section className="bg-[#FCF9F2] py-20 px-6 md:px-12 lg:px-16 w-full flex items-center justify-center">
+        <div className="max-w-[1300px] w-full grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-12 lg:gap-16 items-center">
 
           {/* Left Column: Text Content */}
-          <div className="max-w-xl">
+          <div className="max-w-none pr-0 lg:pr-8">
             <p className="font-sans-custom text-[11px] md:text-xs tracking-[0.25em] text-gray-500 uppercase mb-4">
               Newsletter Signup
             </p>
 
-            <h2 className="font-serif-custom text-4xl md:text-5xl lg:text-[54px] leading-tight text-[#2b2b29] mb-8">
+            <h2 className="font-serif-custom text-4xl md:text-5xl lg:text-[54px] leading-tight text-[#2b2b29] mb-8 italic">
               Ex Files <span className="italic font-light">featuring</span>{' '}
-              <span className="text-[#bfa182]">Pour Decisions</span>
+              <span className="text-[#bfa182] not-italic">Pour Decisions</span>
             </h2>
 
-            <ul className="font-serif-custom list-disc pl-5 space-y-2.5 text-[#3d3d3b] text-lg mb-8 marker:text-gray-400">
+            <ul className="font-serif-custom list-disc pl-5 space-y-2.5 text-black text-[18px] mb-8 marker:text-gray-400">
               <li className="pl-2">Stay up to date on changes in North Carolina law</li>
               <li className="pl-2">Get specialist legal insights to your most pressing family law questions</li>
               <li className="pl-2">Access exclusive guides and resources you won't find anywhere else</li>
             </ul>
 
-            <p className="font-serif-custom italic text-[#6b6a67] text-base leading-relaxed">
+            <p className="font-serif-custom text-[18px] italic text-black text-base leading-relaxed">
               And for a fun twist: don't miss our "Pour Decisions" section, featuring wine tips from our lawyer-wine specialist Deer Designer!
             </p>
           </div>
