@@ -1,4 +1,10 @@
 import React from 'react';
+import { Aboreto } from "next/font/google";
+
+const aboreto = Aboreto({
+  weight: "400",
+  subsets: ["latin"],
+});
 
 /* Brand icons removed from lucide-react — using inline SVGs instead */
 const FacebookIcon = ({ size = 13 }: { size?: number }) => (
@@ -24,7 +30,7 @@ const YoutubeIcon = ({ size = 13 }: { size?: number }) => (
 
 export default function Header() {
   return (
-    <header className="w-full bg-[#15171c] font-serif selection:bg-[#c5aa82] selection:text-[#15171c]">
+    <header className={`w-full bg-[#15171c] ${aboreto.className} selection:bg-[#c5aa82] selection:text-[#15171c]`}>
 
       {/* Top Bar - Socials and Phone */}
       <div className="border-b border-[#292c34]">

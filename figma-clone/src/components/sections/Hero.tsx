@@ -22,11 +22,11 @@ export default function Hero() {
 
       {/* Content Card */}
       <div className="relative z-10 w-[92%] max-w-[850px] rounded-xl border border-white/20 bg-white/5 backdrop-blur-s px-6 py-12 md:px-14 md:py-16 text-center shadow-2xl">
-        <h1 className="text-4xl md:text-[56px] font-serif font-normal text-white mb-6 leading-tight">
+        <h1 className="text-4xl md:text-[70px] font-normal text-white mb-6 leading-tight font-['Cormorant_Garamond',_serif]">
           <span className="italic">Your Future</span> <span className="text-[#c5aa82]">Starts Here</span>
         </h1>
 
-        <p className="text-white/90 text-[15px] md:text-[17px] mb-8 leading-relaxed max-w-[650px] mx-auto font-serif">
+        <p className="text-white/90 text-[15px] md:text-[20px] mb-8 leading-relaxed max-w-[650px] mx-auto font-['Cormorant_Garamond',_serif]">
           Divorce &amp; Family Law Attorneys Serving Durham, Raleigh, Cary, the Triangle,
           and Throughout North Carolina.
         </p>

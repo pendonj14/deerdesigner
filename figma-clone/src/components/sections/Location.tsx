@@ -1,51 +1,63 @@
-import { PhoneCall, FileText, Scale } from "lucide-react";
+import React from "react";
+import { MapPin, Image as ImageIcon } from "lucide-react";
 
-const steps = [
+const locations = [
   {
-    icon: PhoneCall,
-    title: "Free Consultation",
-    desc: "Discuss your case with our experts to understand your legal options and best strategies.",
+    name: "DURHAM OFFICE",
+    address1: "3511 Shannon Road Suite 150",
+    address2: "Durham, NC, 27707"
   },
   {
-    icon: FileText,
-    title: "Case Strategy",
-    desc: "We thoroughly investigate your situation and build a customized, robust legal strategy.",
+    name: "CARY OFFICE",
+    address1: "201 Shannon Oaks Circle Suite 100",
+    address2: "Cary, NC, 27511"
   },
   {
-    icon: Scale,
-    title: "Resolution",
-    desc: "Aggressive representation in negotiations or court to achieve the best possible outcome.",
+    name: "WAKE FOREST OFFICE",
+    address1: "1740 Heritage Center Drive Suite",
+    address2: "202 Wake Forest, NC, 27587"
+  },
+  {
+    name: "PITTSBORO OFFICE",
+    address1: "27 Hillsboro Street Pittsboro,",
+    address2: "NC, 27312"
   }
 ];
 
-export default function Process() {
+export default function Location() {
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-sm font-semibold text-primary uppercase tracking-widest mb-4">How It Works</h2>
-          <h3 className="text-4xl font-serif font-bold mb-6 text-dark">Our Legal Process</h3>
-          <div className="w-24 h-1 bg-primary mx-auto"></div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
-          {/* Connecting Line */}
-          <div className="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 bg-light border-t-2 border-dashed border-primary/30 -z-10"></div>
-
-          {steps.map((step, idx) => (
-            <div key={idx} className="text-center bg-white">
-              <div className="w-24 h-24 mx-auto bg-light rounded-full flex items-center justify-center mb-6 shadow-md border-4 border-white relative">
-                <step.icon className="w-10 h-10 text-primary" />
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-dark text-white rounded-full flex items-center justify-center font-bold">
-                  {idx + 1}
-                </div>
+    <section className="bg-[#11141a] py-16 md:py-24 border-y border-[#c5aa82]/30 px-6">
+      <div className="max-w-[1400px] mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 divide-y md:divide-y-0 lg:divide-x divide-[#c5aa82]/20">
+          
+          {locations.map((loc, idx) => (
+            <div key={idx} className="flex flex-col items-center text-center px-4 md:px-8 py-10 lg:py-0">
+              
+              {/* Icon */}
+              <div className="w-[52px] h-[52px] rounded-full border-[1.5px] border-[#c5aa82] flex items-center justify-center mb-6 opacity-80">
+                <MapPin className="w-5 h-5 text-[#c5aa82]" strokeWidth={1.5} />
               </div>
-              <h4 className="text-2xl font-serif font-bold text-dark mb-4">{step.title}</h4>
-              <p className="text-dark/70 leading-relaxed">
-                {step.desc}
+
+              {/* Title */}
+              <h4 className="text-white text-[16px] md:text-[18px] font-serif uppercase tracking-[0.05em] mb-3">
+                {loc.name}
+              </h4>
+
+              {/* Address */}
+              <p className="text-white/60 text-[14px] md:text-[16px] font-['Cormorant_Garamond',_serif] leading-[1.6] mb-8">
+                {loc.address1} <br />
+                {loc.address2}
               </p>
+
+              {/* Image Placeholder */}
+              <div className="w-full aspect-[4/3] bg-[#f0f2f5] flex items-center justify-center mt-auto shadow-inner rounded-sm">
+                {/* User can replace this block with <img src="/office1.png" className="w-full h-full object-cover" /> */}
+                <ImageIcon className="w-20 h-20 text-[#69788a]" strokeWidth={1} />
+              </div>
+
             </div>
           ))}
+
         </div>
       </div>
     </section>
